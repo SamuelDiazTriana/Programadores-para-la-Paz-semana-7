@@ -1,0 +1,29 @@
+Se envió una petición POST a http://localhost:3000/reportes
+con el siguiente JSON:
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Daño en alumbrado público"
+}
+
+El servidor respondió con:
+{
+  "mensaje": "Reporte registrado",
+  "reporte": {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+}
+
+Luego se consultó la ruta GET http://localhost:3000/reportes
+y el servidor devolvió el array con el reporte registrado:
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
+
+Esto confirma que el servidor guarda los reportes en memoria
+y permite consultarlos posteriormente mientras esté encendido.
